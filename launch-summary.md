@@ -2,7 +2,11 @@
 
 Product: Return Window Desk
 
-Status: LOCAL_COMPLETE_NOT_PUBLISHED
+Status: PUBLISHED_GITHUB_PUBLIC
+
+GitHub main: https://github.com/ZhenyuanPAN822/return-window-desk
+
+GitHub Chinese branch: https://github.com/ZhenyuanPAN822/return-window-desk/tree/zh-CN
 
 ## Positioning
 
@@ -20,7 +24,6 @@ Return Window Desk is a local-first post-purchase deadline desk that turns order
 
 ## Ship Notes
 
-This product is not yet pushed to GitHub. It is ready for local review and can be published after the user confirms.
+This product has been pushed to GitHub with English `main` as the default branch and Chinese GitHub presentation files on `zh-CN`.
 
 The README intentionally does not claim email connection, store account integration, automatic returns, OCR, or legal advice.
-
