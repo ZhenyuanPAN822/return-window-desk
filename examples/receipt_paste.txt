@@ -1,0 +1,20 @@
+Merchant: Best Buy
+Order Number: BBY-9991
+Item: Wireless Router
+Order Date: April 24, 2026
+Total: $149.99
+
+Store: Amazon
+Order # AMZ-7777
+Product: Desk Mat
+Purchase Date: 2026-04-03
+Amount: $25.00
+
+Retailer: Apple
+Receipt: APL-5555
+Description: USB-C Cable
+Date: 04/16/2026
+Price: $19.00
+
+This block is missing structured fields and should be rejected.
+

@@ -1,0 +1,26 @@
+purchase_date,merchant,item,order_id,amount,category,status,receipt_available,unopened
+2026-04-26,Apple,AirPods Pro,APL-1001,249.00,electronics,keep_or_review,true,true
+2026-04-20,Best Buy,USB-C Monitor,BBY-2201,329.99,electronics,return,true,true
+2026-04-18,Amazon,Running Shoes,AMZ-8821,89.95,apparel,wrong_item,true,false
+2026-04-15,Target,Blender,TGT-3910,74.99,kitchen,keep_or_review,true,true
+2026-04-10,Walmart,Kids Bike,WMT-1492,148.00,sports,defective,true,false
+2026-04-05,Amazon,Phone Case,AMZ-8822,18.99,accessories,keep_or_review,true,true
+2026-04-01,Best Buy,Laptop Sleeve,BBY-2202,34.99,accessories,keep_or_review,false,true
+2026-03-28,Costco,Air Purifier,CST-7311,179.00,home,keep_or_review,true,true
+2026-03-22,IKEA,Desk Lamp,IKEA-1120,39.99,home,keep_or_review,true,false
+2026-03-15,Amazon,Mechanical Keyboard,AMZ-8823,119.00,electronics,defective,true,false
+2026-03-09,Target,Winter Jacket,TGT-3911,129.99,apparel,keep_or_review,false,true
+2026-03-01,Walmart,Vacuum Cleaner,WMT-1493,219.00,home,broken,true,false
+2026-02-20,Apple,iPad Case,APL-1002,79.00,accessories,keep_or_review,true,true
+2026-02-14,Best Buy,Noise Cancelling Headphones,BBY-2203,279.99,electronics,keep_or_review,true,true
+2026-02-01,Amazon,Coffee Grinder,AMZ-8824,64.00,kitchen,keep_or_review,true,true
+2026-01-15,Target,Bookshelf,TGT-3912,160.00,furniture,keep_or_review,true,false
+2026-01-08,Walmart,Portable Heater,WMT-1494,55.00,home,defective,false,false
+2025-12-20,Apple,Magic Keyboard,APL-1003,99.00,electronics,keep_or_review,true,true
+2025-11-28,Best Buy,Smart TV,BBY-2204,699.00,electronics,broken,true,false
+2025-10-10,Amazon,Office Chair,AMZ-8825,189.99,furniture,keep_or_review,true,false
+2025-09-01,Target,Backpack,TGT-3913,49.99,apparel,keep_or_review,true,true
+2025-07-04,Walmart,Camping Tent,WMT-1495,139.00,outdoor,keep_or_review,true,true
+2025-05-20,Costco,Espresso Machine,CST-7312,499.00,kitchen,broken,true,false
+2025-04-15,Amazon,Earbuds,AMZ-8826,59.99,electronics,broken,false,false
+

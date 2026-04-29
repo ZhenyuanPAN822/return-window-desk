@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Return Window Desk</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Local-first post-purchase deadline desk</p>
+          <h1>Return Window Desk</h1>
+          <p class="hero-copy">Import purchase exports or pasted order text, calculate return and warranty deadlines, then get a priority queue with evidence checklists before the window closes.</p>
+        </div>
+        <div class="hero-actions">
+          <button id="loadSample">Load sample</button>
+          <button id="runAnalysis" class="primary">Run analysis</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>1. Intake</h2>
+          <div class="tabs">
+            <button class="tab active" data-tab="csv">CSV</button>
+            <button class="tab" data-tab="text">Receipt text</button>
+            <button class="tab" data-tab="manual">Manual</button>
+            <button class="tab" data-tab="policy">Policy JSON</button>
+          </div>
+          <div id="tab-csv" class="tab-panel active">
+            <textarea id="csvInput" placeholder="Paste order/purchase CSV. Required: purchase date, merchant/store, item/product. Optional: amount, order id, category, status."></textarea>
+            <button id="parseCsv">Parse CSV</button>
+          </div>
+          <div id="tab-text" class="tab-panel">
+            <textarea id="textInput" placeholder="Paste order confirmation or receipt text blocks with Merchant/Store, Order Date/Purchase Date, Item/Product, Total/Amount."></textarea>
+            <button id="parseText">Parse receipt text</button>
+          </div>
+          <div id="tab-manual" class="tab-panel">
+            <div class="form-grid">
+              <input id="manualMerchant" placeholder="Merchant" />
+              <input id="manualItem" placeholder="Item" />
+              <input id="manualDate" type="date" />
+              <input id="manualAmount" placeholder="Amount" type="number" step="0.01" />
+              <select id="manualStatus">
+                <option value="keep_or_review">keep_or_review</option>
+                <option value="return">return</option>
+                <option value="defective">defective</option>
+                <option value="broken">broken</option>
+                <option value="wrong_item">wrong_item</option>
+              </select>
+              <input id="manualOrder" placeholder="Order ID" />
+            </div>
+            <button id="addManual">Add purchase</button>
+          </div>
+          <div id="tab-policy" class="tab-panel">
+            <textarea id="policyJson" placeholder='Optional custom policy JSON, e.g. {"best buy":{"return_days":30,"warranty_days":730,"method":"custom"}}'></textarea>
+          </div>
+          <p id="status" class="muted"></p>
+        </article>
+
+        <article class="panel">
+          <h2>2. Review normalized purchases</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Merchant</th>
+                  <th>Item</th>
+                  <th>Amount</th>
+                  <th>Source</th>
+                  <th>Review</th>
+                </tr>
+              </thead>
+              <tbody id="purchaseRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="metrics">
+        <article><span>Purchases</span><strong id="mCount">0</strong></article>
+        <article><span>Open return windows</span><strong id="mOpen">0</strong></article>
+        <article><span>Deadlines soon</span><strong id="mSoon">0</strong></article>
+        <article><span>Value at risk</span><strong id="mRisk">$0</strong></article>
+      </section>
+
+      <section class="result-grid">
+        <article class="panel">
+          <h2>Priority queue</h2>
+          <div id="queue" class="cards"></div>
+        </article>
+        <article class="panel">
+          <h2>Evidence checklist</h2>
+          <div id="evidence" class="cards"></div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Export preview</h2>
+        <pre id="preview">Run analysis to save Markdown and JSON reports in outputs/.</pre>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
+
